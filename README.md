@@ -7,3 +7,4 @@ VSSLAN2021.zip    Estimates of 'Chronic' Malnutrition in Children, poster, Campo
 UPJPEDR2023.zip   Ultraprocessed foods in Peruvian Children, manuscript submitted, Miranda et al 2023 (8966Kb).
 CUTHBN32024.zip   Impact of WHO 2024 cutoff upon ENDES prevalence 2009-2023, Campos et al 2024 (2448Kb).
 CUTHBN32025.zip   Impact of WHO 2024 cutoff upon ENDES prevalence 2009-2023, Campos et al 2024 (1730Kb), update.
+NUTCRI12026.zip   Critical Nutrients in Peruvian children, preprint & paper, Miranda et al 2026 (1839Kb).
